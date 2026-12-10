@@ -1,6 +1,6 @@
 # Artem Elyashevich — Java Backend Developer
 
-Java backend developer building digital banking and cryptocurrency exchange systems at Softclub. Integrates payment providers and blockchain services, develops event-driven notifications, optimizes SQL and database access, and expands automated test coverage. Works with Spring Boot, PostgreSQL, Kafka and RabbitMQ across microservices and monolithic applications.
+Java backend developer with experience building digital banking and cryptocurrency exchange systems. Integrates payment providers and blockchain services, develops event-driven notifications, optimizes SQL and database access, and expands automated test coverage. Works with Spring Boot, PostgreSQL, Kafka and RabbitMQ across microservices and monolithic applications.
 
 ## Professional experience
 
@@ -59,9 +59,9 @@ May 2025 – Feb 2026
 
 - **Bank Management API:** Spring Boot banking API with Spring Security, JWT, Redis and Elasticsearch.
 - **E-commerce API:** Spring Boot and Spring Cloud API using Kafka, Redis, MySQL and MongoDB.
-- **[Migration Tool](https://github.com/artemelyashevich/db-migrations):** Java/JDBC database migration library with MySQL and H2 support.
-- **[MMF-Ask](https://github.com/artemelyashevich/mmf-ask):** question-and-answer CRUD API using Spring Boot, Spring Security, JWT, WebSockets and MongoDB.
-- **[Order Microservices](https://github.com/artemelyashevich/order-microservices):** order management with Spring Boot, Kafka and MongoDB.
+- **Migration Tool:** Java/JDBC database migration library with MySQL and H2 support.
+- **MMF-Ask:** question-and-answer CRUD API using Spring Boot, Spring Security, JWT, WebSockets and MongoDB.
+- **Order Microservices:** order management with Spring Boot, Kafka and MongoDB.
 
 ## Education and languages
 
