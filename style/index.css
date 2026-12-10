@@ -240,3 +240,66 @@ li:last-child {
     font-size: 0.8rem;
   }
 }
+/* Keep long contact details and technology lists readable at every width. */
+.resume_header { gap: 24px; }
+.resume_header-contacts { width: auto; font-size: 0.875rem; overflow-wrap: anywhere; }
+.resume_header-title h1 { font-size: 2.4rem; }
+.resume-intro { line-height: 1.65; }
+.resume-body { gap: 24px; }
+.resume-main { width: 72%; min-width: 0; }
+.resume-right { width: 28%; min-width: 0; }
+.resume-main h2 { margin-top: 24px; }
+.resume-main section:first-child h2 { margin-top: 0; }
+.resume-main-project { margin: 14px 0 0; padding: 18px; }
+.resume-main-project-description { line-height: 1.6; }
+.resume-main-project-top { flex-wrap: wrap; gap: 4px 16px; }
+.resume-main-project-top span { font-size: 0.875rem; }
+.resume-main-project-bottom { flex-wrap: wrap; gap: 12px; }
+.resume-main-project-technologies { flex-wrap: wrap; gap: 6px; margin-left: 0; }
+.resume-main-project-technologies-technology { font-size: 0.8rem; cursor: default; }
+.experience .resume-main-project-top { padding: 10px 0; border-bottom: 1px solid #ddd; }
+.experience .resume-main-project-top:last-child { border-bottom: 0; }
+.section-note { margin-top: 8px; color: #555; font-size: 0.9rem; }
+a:hover { text-decoration: underline; }
+a:focus-visible { outline: 2px solid #007bff; outline-offset: 4px; }
+
+@media (max-width: 800px) {
+    .resume { padding: 24px; }
+    .resume_header { flex-wrap: wrap; }
+    .resume-body { flex-direction: column; }
+    .resume-main, .resume-right { width: 100%; }
+    .resume-right { border-left: 0; padding-left: 0; }
+    .resume-footer-contacts { flex-wrap: wrap; }
+}
+
+@media print {
+    @page { size: A4; margin: 12mm; }
+    body { font-size: 10pt; }
+    .resume { max-width: none; margin: 0; padding: 0; border: 0; box-shadow: none; }
+    .resume_header { padding: 0 0 10px; }
+    .resume_header-title h1 { font-size: 24pt; }
+    .resume_header-title p { font-size: 13pt; }
+    .resume-intro { padding: 12px 0; }
+    .resume-intro img { max-width: 75px; }
+    .resume-body { display: block; }
+    .resume-main, .resume-right { width: 100%; }
+    .resume-right { border: 0; padding: 16px 0 0; }
+    .resume-main-project, .resume-right-item { break-inside: avoid; }
+    h2, h3 { break-after: avoid; }
+    .resume-main-project { background: none; border: 1px solid #ddd; padding: 10px; }
+    .resume-footer { display: none; }
+    a { color: #272727; }
+}
+
+/* Professional experience stays readable in the browser and across printed pages. */
+.work-project { margin-top: 18px; }
+.work-project h4 { font-size: 1rem; }
+.work-project-dates { margin: 3px 0 8px; color: #555; font-size: 0.875rem; }
+.achievement-list { padding-left: 20px; line-height: 1.55; }
+.achievement-list li { list-style: disc; margin: 0 0 6px; }
+.achievement-list li:last-child { margin-top: 0; }
+.work-project-stack { margin-top: 8px; font-size: 0.85rem; line-height: 1.5; color: #444; }
+@media print {
+    .professional-role { break-inside: auto; }
+    .work-project { break-inside: avoid; }
+}
