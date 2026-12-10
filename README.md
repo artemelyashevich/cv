@@ -55,14 +55,6 @@ May 2025 – Feb 2026
 - **Full stack:** TypeScript, JavaScript, Node.js, Express, React, Next.js, Tailwind CSS, Prisma ORM.
 - **Tools:** Git, Maven, Docker, Swagger, Postman, Sonar.
 
-## Selected project experience
-
-- **Bank Management API:** Spring Boot banking API with Spring Security, JWT, Redis and Elasticsearch.
-- **E-commerce API:** Spring Boot and Spring Cloud API using Kafka, Redis, MySQL and MongoDB.
-- **Migration Tool:** Java/JDBC database migration library with MySQL and H2 support.
-- **MMF-Ask:** question-and-answer CRUD API using Spring Boot, Spring Security, JWT, WebSockets and MongoDB.
-- **Order Microservices:** order management with Spring Boot, Kafka and MongoDB.
-
 ## Education and languages
 
 Mechanics and Mathematics, Belarusian State University · 2023 – Present.
